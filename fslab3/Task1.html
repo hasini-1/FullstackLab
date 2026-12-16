@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors and Basic Styling</title>
+    <style>
+        p {
+            color: blue;
+        }
+
+        #college {
+            background-color: rgb(106, 124, 124);
+            color: antiquewhite;
+            text-align: center;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        .red {
+            background-color: brown;
+            color: whitesmoke;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .blue {
+            background-color: blue;
+            color: whitesmoke;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .green {
+            background-color: green;
+            color: whitesmoke;
+            text-align: center;
+            padding: 5px;
+        }
+        
+        a[href*="http"]{
+            color: rgb(191, 226, 214);
+            background-color: rgb(97, 97, 67);
+            text-align: center;
+            padding: 5px;
+
+        }
+
+        a:hover{
+            color: whitesmoke;
+            background-color: brown;
+            font-size: 25px;
+        }
+
+        p::first-letter{
+            font-size: 30px;
+        }
+        li:nth-child(even){
+            color: red;
+            font-size: 20px;
+        }
+        h2::before{
+            content: "**";
+            font-size: 25px;
+            color: brown;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <h1>My College Website</h1>
+    <h2>About Our College</h2>
+
+    <p>Our college provides quality education and practical learning opportunities.</p>
+    <p>Students can participate in various technical and cultural activities.</p>
+
+    <h2>Departments Available</h2>
+
+    <ul>
+        <li class="red">Computer Science</li>
+        <li class="blue">Information Technology</li>
+        <li class="green">Artificial Intelligence</li>
+    </ul>
+
+    <h2>Popular Activities</h2>
+
+    <ol>
+        <li class="red">Hackathons</li>
+        <li class="blue">Workshops</li>
+        <li class="green">Technical Events</li>
+    </ol>
+
+    <div id="college">
+        <h2>Our Campus</h2>
+        <p>Our campus provides laboratories, libraries and sports facilities.</p>
+    </div>
+
+    <h2>Useful Links</h2>
+
+    <a href="https://www.google.com/">Google</a>
+    <a href="https://www.wikipedia.org/">Wikipedia</a>
+    <a href="https://www.github.com/">GitHub</a>
+
+    <h2>List Of Fruits</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+        <li>Papaya</li>
+        <li>Muskmelon</li>
+        <li>Watermelon</li>
+        <li>Litchi</li>
+        <li>kiwi</li>
+        <li>orange</li>
+        <li>Guava</li>
+    </ul>
+
+</body>
+</html>
