@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The CSS Box Model And Layout Fundamentals</title>
+
+    <style>
+        #boxmodel-1 {
+            border: red solid 3px;
+            width: 200px;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            display: block;
+            border-radius: 20px;
+        }
+
+        #boxmodel-2 {
+            border: blue solid 3px;
+            width: 200px;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            display: block;
+            border-radius: 20px;
+        }
+
+        #boxmodel-3 {
+            border: green solid 3px;
+            width: 200px;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            display: block;
+            border-radius: 20px;
+        }
+
+        #boxmodel-4 {
+            border: red solid 3px;
+            padding: 10px;
+            margin: 20px;
+            display: inline;
+            border-radius: 20px;
+        }
+
+        #boxmodel-5 {
+            border: blue solid 3px;
+            padding: 10px;
+            margin: 20px;
+            display: inline;
+            border-radius: 20px;
+        }
+
+        #boxmodel-6 {
+            border: green solid 3px;
+            padding: 10px;
+            margin: 20px;
+            display: inline;
+            border-radius: 20px;
+        }
+        #boxmodel-7 {
+            border: red solid 3px;
+            width: 200px;
+            height: 100px;
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            border-radius: 20px;
+        }
+
+        #boxmodel-8 {
+            border: blue solid 3px;
+            width: 200px;
+            height: 100px;
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            border-radius: 20px;
+        }
+
+        #boxmodel-9 {
+            border: green solid 3px;
+            width: 200px;
+            height: 100px;
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            border-radius: 20px;
+        }
+
+        .content-box {
+            width: 300px;
+            height: 150px;
+            padding: 20px;
+            border: 5px solid red;
+            margin: 20px;
+            box-sizing: content-box;
+            background-color: lightblue;
+        }
+
+        .border-box {
+            width: 300px;
+            height: 150px;
+            padding: 20px;
+            border: 5px solid green;
+            margin: 20px;
+            box-sizing: border-box;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Display Block</h1>
+
+    <div id="boxmodel-1">BOX-1</div>
+    <div id="boxmodel-2">BOX-2</div>
+    <div id="boxmodel-3">BOX-3</div>
+
+    <h1>Display Inline</h1>
+
+    <div id="boxmodel-4">BOX-1</div>
+    <div id="boxmodel-5">BOX-2</div>
+    <div id="boxmodel-6">BOX-3</div>
+
+    <h1>Display Inline-Block</h1>
+
+    <div id="boxmodel-7">BOX-1</div>
+    <div id="boxmodel-8">BOX-2</div>
+    <div id="boxmodel-9">BOX-3</div>
+
+
+    <h2>Content Box</h2>
+    <div class="content-box">
+        This is Content Box
+    </div>
+
+    <h2>Border Box</h2>
+    <div class="border-box">
+        This is Border Box
+    </div>
+
+</body>
+</html>
