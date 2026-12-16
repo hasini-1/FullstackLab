@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Positioning and Float</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+
+
+        .container {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            width: 75px;
+            height: 75px;
+            border: 2px solid black;
+            background-color: red;
+            margin-right: 3px;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 20px;
+        }
+
+
+ 
+
+        .float-section {
+            display: flow-root;
+            margin-top: 20px;
+        }
+
+        .float-section img {
+            float: left;
+            width: 300px;
+            height: 200px;
+            margin: 20px;
+        }
+
+        .float-section p {
+            font-size: 18px;
+            font-family: Lucida Sans, Arial, sans-serif;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+
+    
+
+        .layout {
+            position: relative;
+            min-height: 250px;
+            border: 2px solid black;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .sidebar {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 180px;
+            height: 200px;
+            background-color: steelblue;
+            color: white;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .main-content {
+            margin-left: 210px;
+            padding: 10px;
+            background-color: lightyellow;
+            min-height: 180px;
+        }
+
+        .main-content h3 {
+            color: darkblue;
+        }
+
+
+        .header{
+            background-color:blue;
+            color:white;
+            padding:10px;
+            position:sticky;
+            top:0;
+        }
+
+    </style>
+</head>
+
+<body>
+ 
+ <div class="header"> <h1 class="main">Advanced Positioning and Float</h1> </div>
+
+    <h2>Static Position</h2>
+
+    <div class="container">
+        <div class="box">One</div>
+        <div class="box blue">Two</div>
+        <div class="box">Three</div>
+        <div class="box">Four</div>
+    </div>
+
+    <h2>Position: Relative</h2>
+
+    <div class="container">
+        <div class="box">One</div>
+        <div class="box blue relative">Two</div>
+        <div class="box">Three</div>
+        <div class="box">Four</div>
+    </div>
+
+
+
+
+    <div class="float-section">
+
+        <img src="https://media.istockphoto.com/id/1182604867/photo/amazing-in-nature-beautiful-waterfall-at-colorful-autumn-forest-in-fall-season.jpg?s=612x612&w=0&k=20&c=x89VzytAsTT1nRgTYyYhxYAt_QutVQ25iLENBbaRaRE="
+             alt="Waterfall">
+
+        <p>
+            The position: static property is the default positioning
+            method in CSS. Elements with static positioning are
+            displayed in their normal document flow, following the
+            order in which they are written in the HTML code.
+            They cannot be moved using CSS properties like top,
+            right, bottom, and left. All elements appear in their
+            natural positions without any additional positioning.
+        </p>
+
+        <p>
+            The position: relative property allows you to move an
+            element from its normal position in the document flow.
+            When an element is set to position: relative, it can be
+            shifted using the top, right, bottom, and left properties.
+            The space originally occupied by the element remains
+            reserved, and other elements will not adjust their
+            positions to fill that space.
+        </p>
+
+    </div>
+
+
+
+
+    <div class="layout">
+
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Home</p>
+            <p>About</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="main-content">
+            <h3>Main Content Area</h3>
+
+            <p>
+                This is the main content area of the webpage.
+                It occupies the remaining available space
+                beside the sidebar.
+            </p>
+
+            <p>
+                The sidebar is positioned absolutely inside
+                the parent container, while the main content
+                area adjusts according to the available width.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
