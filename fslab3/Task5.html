@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transitions And Animations</title>
+    <style>
+        .button{
+            background-color:rgb(180, 233, 215);
+            border:none;
+            border-radius:5px;
+            color:black;
+            padding:10px;
+        }
+        button:hover{
+            background-color:rgb(0, 255, 255);
+            color:brown;
+            transition:all 0.3s ease-in-out;
+        }
+        .rotate-image {
+    width: 150px;
+    height: 150px;
+    animation: rotate 2s linear infinite;
+    margin:50px;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+    </style>
+</head>
+<body>
+    <button class="button">Click Me</button>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrG_nMF81dIkD-N8wOPEz4eJHKgNJ1dMvZr1MiQKvXCA&s=10" alt="CSS Animation Example" class="rotate-image">
+
+</body>
+</html>
