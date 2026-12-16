@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Bar and Responsive Media Queries</title>
+
+    <style>
+        .navbar {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: #c6e30b;
+            width: 100%;
+        }
+
+        .navbar li {
+            display: inline-block;
+            padding: 15px 25px;
+        }
+
+        .navbar li a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+
+
+
+
+        @media (max-width: 600px) {
+
+            .navbar li {
+                display: block;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Navigation Bar</h2>
+
+    <ul class="navbar">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</body>
+</html>
